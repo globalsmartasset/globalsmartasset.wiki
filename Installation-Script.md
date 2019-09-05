@@ -28,6 +28,12 @@
 Now Write file With Your Favorite  Editor
 `rpcuser=******`
 `rpcpassword=**************`
+`addnode=45.76.5.27`
+`addnode=104.248.184.178`
+`addnode=108.61.82.20`
+`addnode=144.202.6.109`
+`addnode=209.151.196.116`
+`addnode=144.202.6.109`
 
 ### Now Run the daemon
 `globalsmartassetd -daemon`
